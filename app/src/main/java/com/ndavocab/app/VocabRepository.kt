@@ -68,7 +68,7 @@ object VocabRepository {
 
     fun getPlan(context: Context): PlanData {
         cachedPlan?.let { return it }
-        val jsonStr = GZIPInputStream(context.assets.open("plan_90_and_sets.json.gz")).bufferedReader().use { it.readText() }
+        val jsonStr = try { context.assets.open("plan_90_and_sets.json").bufferedReader().use { it.readText() } } catch (_: Exception) { "{\"dayVocab\":[],\"dayQuiz\":[],\"ndaSets\":[]}" }
         val obj = JSONObject(jsonStr)
         fun parseNested(key: String): List<List<Int>> {
             val a = obj.getJSONArray(key)
