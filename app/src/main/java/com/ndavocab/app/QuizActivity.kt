@@ -37,8 +37,7 @@ class QuizActivity : AppCompatActivity() {
         binding = ActivityQuizBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        optionButtons = listOf(binding.btnOpt0, binding.btnOpt1, binding.btnOpt2, binding.btnOpt3)
-        binding.btnBackQuiz.setOnClickListener { finish() }
+        optionButtons = listOf(binding.btnOpt1, binding.btnOpt2, binding.btnOpt3, binding.btnOpt4)
         binding.btnNextQuestion.setOnClickListener {
             if (currentIndex < questions.lastIndex) {
                 currentIndex++

@@ -25,15 +25,15 @@ class MainActivity : AppCompatActivity() {
 
         allEntries = VocabRepository.getAll(this)
         val plan = VocabRepository.getPlan(this)
-        binding.tvSubtitle.text = "${allEntries.size} Words • ${plan.ndaSets.size}x50 NDA Sets • Made by Shiv Shankar ♥ MRPSS Pvt. Ltd."
+        binding.tvHeaderCount.text = "${allEntries.size} Words • ${plan.ndaSets.size}x50 NDA Sets • Made by Shiv Shankar ♥ MRPSS Pvt. Ltd."
 
         adapter = VocabAdapter { entry ->
             val i = Intent(this, WordDetailActivity::class.java)
             i.putExtra(WordDetailActivity.EXTRA_ID, entry.id)
             startActivity(i)
         }
-        binding.recyclerVocab.layoutManager = LinearLayoutManager(this)
-        binding.recyclerVocab.adapter = adapter
+        binding.rvVocab.layoutManager = LinearLayoutManager(this)
+        binding.rvVocab.adapter = adapter
 
         binding.etSearch.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
@@ -46,11 +46,10 @@ class MainActivity : AppCompatActivity() {
 
         val chipMap = mapOf(
             binding.chipAll to "ALL",
-            binding.chipWord to "WORD",
-            binding.chipIdiom to "IDIOM",
+            binding.chipWords to "WORD",
+            binding.chipIdioms to "IDIOM",
             binding.chipForeign to "FOREIGN",
-            binding.chipConfusable to "CONFUSABLE",
-            binding.chipSaved to "SAVED"
+            binding.chipBookmarked to "SAVED"
         )
         chipMap.forEach { (chip, tag) ->
             chip.setOnClickListener {
@@ -153,6 +152,6 @@ class MainActivity : AppCompatActivity() {
         }
         adapter.submitList(filtered)
         val prefix = if (currentDayFilter in 1..90) "Day $currentDayFilter • " else ""
-        binding.tvCount.text = "${prefix}Showing ${filtered.size} items"
+        binding.tvHeaderCount.text = "${prefix}${filtered.size} items • Shiv Shankar ♥ MRPSS Pvt. Ltd."
     }
 }
