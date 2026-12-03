@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.FocusLockApp" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/accent</item>
+    <style name="Theme.NdaVocabApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/nda_navy</item>
+        <item name="colorSecondary">@color/nda_gold</item>
         <item name="android:windowBackground">@color/bg_surface</item>
     </style>
 </resources>

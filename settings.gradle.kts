@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "FocusLockApp"
+rootProject.name = "NdaVocabApp"
 include(":app")

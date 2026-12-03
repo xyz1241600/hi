@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.focuslock.app"
+    namespace = "com.ndavocab.app"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.focuslock.app"
+        applicationId = "com.ndavocab.app"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

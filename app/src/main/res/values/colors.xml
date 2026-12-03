@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="primary">#1E3A8A</color>
-    <color name="primary_dark">#172554</color>
-    <color name="accent">#0EA5E9</color>
+    <color name="nda_navy">#0F2347</color>
+    <color name="nda_gold">#D4AF37</color>
     <color name="bg_surface">#F8FAFC</color>
     <color name="card_bg">#FFFFFF</color>
     <color name="text_primary">#0F172A</color>
     <color name="text_secondary">#475569</color>
-    <color name="success">#16A34A</color>
-    <color name="danger">#DC2626</color>
-    <color name="selected_tint">#DBEAFE</color>
+    <color name="syn_bg">#DCFCE7</color>
+    <color name="syn_text">#166534</color>
+    <color name="ant_bg">#FEE2E2</color>
+    <color name="ant_text">#991B1B</color>
+    <color name="tag_bg">#E0E7FF</color>
+    <color name="tag_text">#1E40AF</color>
 </resources>
